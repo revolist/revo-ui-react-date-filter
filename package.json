@@ -24,7 +24,7 @@
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.1",
     "typescript": "6.0.3",
-    "vite": "8.2.4"
+    "vite": "8.2.6"
   },
   "description": "React date-range reporting filter using Revo UI public date utilities",
   "license": "MIT",
